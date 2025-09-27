@@ -1,0 +1,35 @@
+{
+  "name": "2do_parcial_desaweb_oscarcarranza5573",
+  "version": "1.0.0",
+  "description": "API de Cartelera de Películas - Oscar Carranza 5573",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OscarCarranza5573/2do_parcial_Desaweb_OscarCarranza5573.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OscarCarranza5573/2do_parcial_Desaweb_OscarCarranza5573/issues"
+  },
+  "homepage": "https://github.com/OscarCarranza5573/2do_parcial_Desaweb_OscarCarranza5573#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.1",
+    "mssql": "^11.0.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
